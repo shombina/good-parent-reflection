@@ -22,6 +22,7 @@ This first version is intentionally simple. It is primarily:
 
 - a reusable prompt
 - a reusable skill
+- a Claude-compatible skill ZIP for upload through `Customize -> Skills`
 - a structured reflection schema
 - a few realistic examples
 
@@ -38,6 +39,8 @@ If you want to use this with Claude or ChatGPT directly, start with:
 - [Good Parent Prompt universal.txt](./Good%20Parent%20Prompt%20universal.txt) for plain copy-paste use across tools
 - [Good Parent Prompt mobile.md](./Good%20Parent%20Prompt%20mobile.md) for a mobile-friendly version with QR access
 - [PROMPT.md](./PROMPT.md) for the fuller repository version
+
+For Claude custom skills, upload [Good Parent Reflection Claude Skill.zip](./Good%20Parent%20Reflection%20Claude%20Skill.zip) in `Customize -> Skills`. The ZIP contains the required `good-parent-reflection/skill.md` package. For Gemini, use the prompt files rather than this Claude skill package.
 
 QR for downloading the universal `.txt` prompt on your phone:
 
