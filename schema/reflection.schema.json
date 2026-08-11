@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grainsofgood.org/schemas/reflection.schema.json",
+  "title": "Good Parent Reflection Record",
+  "description": "A compact structured reflection for a meaningful parent-reported behavioral episode.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "entry_type",
+    "summary",
+    "context",
+    "abc",
+    "parent_response",
+    "outcome",
+    "possible_function",
+    "replacement_skill",
+    "strategy_tried",
+    "result_of_strategy",
+    "grain_of_good",
+    "next_experiment",
+    "things_to_watch",
+    "tags",
+    "follow_up_worthwhile"
+  ],
+  "properties": {
+    "entry_type": {
+      "const": "behavior_reflection",
+      "description": "Discriminator for the reflection record type."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short plain-language summary of the episode."
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "activity",
+        "location",
+        "people_present",
+        "time_context"
+      ],
+      "properties": {
+        "activity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "people_present": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "time_context": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "abc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "antecedent",
+        "behavior",
+        "consequence"
+      ],
+      "properties": {
+        "antecedent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "behavior": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "consequence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "parent_response": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "outcome": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "possible_function": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hypothesis",
+        "confidence"
+      ],
+      "properties": {
+        "hypothesis": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Tentative plain-language function hypothesis only."
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      }
+    },
+    "replacement_skill": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "strategy_tried": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result_of_strategy": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "grain_of_good": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_experiment": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "things_to_watch": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "follow_up_worthwhile": {
+      "type": "boolean"
+    }
+  }
+}

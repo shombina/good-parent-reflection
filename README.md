@@ -1,0 +1,164 @@
+# Good Parent Reflection
+
+*by Grains of Good*
+
+**Talk about what happened. See the patterns over time.**
+
+A voice-first, ABA-informed reflection prompt for parents.
+
+Talk naturally to ChatGPT, Claude, Gemini, or another capable conversational AI about something that happened with your child. Good Parent Reflection helps reconstruct the episode, notice behavioral patterns, identify small signs of progress, and decide what might be useful to observe or try next.
+
+**No worksheets. No ABA terminology required. Just talk.**
+
+## What It Is
+
+Good Parent Reflection is a small open-source prototype centered on one idea:
+
+Parent speaks naturally -> AI helps reflect -> useful structure is extracted -> patterns can become visible over time.
+
+The parent does not need to fill out forms, manually label behaviors, or know clinical language. The AI does the organizing work and returns a clearer picture of what happened.
+
+This first version is intentionally simple. It is primarily:
+
+- a reusable prompt
+- a structured reflection schema
+- a few realistic examples
+
+## What It Is Not
+
+Good Parent Reflection is not:
+
+- a diagnostic tool
+- an AI BCBA
+- a therapist
+- a medical product
+- a replacement for professional support
+- a behavior treatment plan
+
+It is an educational and reflective tool designed to help a parent think more clearly about a difficult or meaningful episode.
+
+## Why Voice-First Matters
+
+Parents often notice useful details while talking, not while filling out a form. Voice input is especially important because real parenting stories are usually messy:
+
+- details arrive out of order
+- feelings and facts get mixed together
+- the same moment gets retold twice
+- the parent may be upset, tired, or guilty
+
+Good Parent Reflection is designed for that kind of input. The parent can ramble. The AI should reconstruct the episode without turning the conversation into an assessment.
+
+## What "Grains of Good" Means
+
+"Grains of good" are small, observable signs of progress that are easy to miss in daily life.
+
+Examples:
+
+- the protest ended faster
+- the child asked for help once
+- there was less aggression than last time
+- a transition needed fewer prompts
+- recovery came sooner
+- the parent noticed the trigger earlier
+
+The goal is not forced positivity. A grain of good should be behaviorally meaningful and supported by what actually happened.
+
+## How To Use
+
+1. Open [PROMPT.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/PROMPT.md).
+2. Copy the prompt into your AI tool of choice.
+3. Talk or type naturally about a specific episode with your child.
+4. Let the AI reflect the episode back to you.
+5. Save only the compact structured reflection if it feels useful to keep.
+
+The interaction works best when the parent describes one concrete episode at a time.
+
+## How The Reflection Works
+
+Under the hood, the prompt uses an ABA-informed lens without requiring ABA language from the parent.
+
+It tries to clarify:
+
+- what happened right before
+- what the child observably did
+- what happened after
+- how the parent responded
+- what may be worth noticing next
+
+When useful, it also records:
+
+- possible function hypotheses
+- a likely replacement skill
+- one small experiment
+- one grain of good
+
+Hypotheses are kept tentative. Missing details should stay unknown rather than being invented.
+
+## Memory And Patterns Over Time
+
+The long-term value is not generic parenting advice. It is the ability to notice patterns across multiple reflections.
+
+Over time, a system built on these reflections may be able to surface observations such as:
+
+- difficult transitions often follow screen time
+- one strategy seems to shorten recovery
+- a replacement skill is starting to appear
+- intensity is changing even when hard days still happen
+
+This repository does not build that memory layer yet. It only creates the prompt and structure needed to test whether the interaction is valuable.
+
+## Privacy And Data Minimization
+
+Good Parent Reflection should preserve the smallest useful artifact.
+
+That means:
+
+- do not save every conversation by default
+- do not save unrelated venting
+- do not store full transcripts unless explicitly needed
+- do not fabricate details to complete a record
+
+The goal is to retain compact, meaningful reflections rather than broad personal histories.
+
+## Limitations And Safety
+
+This tool does not diagnose autism, ADHD, anxiety, developmental disorders, or other medical or psychological conditions.
+
+It does not replace a pediatrician, psychologist, therapist, BCBA, or other qualified professional.
+
+It should not recommend punishment, humiliation, unsafe extinction, withholding essentials, or restrictive interventions.
+
+If a situation involves serious self-injury, aggression, elopement, choking, dangerous ingestion, suspected abuse, acute medical symptoms, or any immediate safety risk, parents should seek appropriate professional or emergency help.
+
+## Repository Contents
+
+```text
+good-parent-reflection/
+├── README.md
+├── PROMPT.md
+├── LICENSE
+├── schema/
+│   └── reflection.schema.json
+└── examples/
+    ├── transition.md
+    ├── bedtime.md
+    └── denied-access.md
+```
+
+## Examples
+
+The examples show the intended flow:
+
+- messy voice-like parent input
+- conversational AI reflection
+- extracted structured reflection
+
+See:
+
+- [examples/transition.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/examples/transition.md)
+- [examples/bedtime.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/examples/bedtime.md)
+- [examples/denied-access.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/examples/denied-access.md)
+
+## License
+
+This repository uses the MIT License so the prompt, examples, and schema can be reused, adapted, and tested easily.
