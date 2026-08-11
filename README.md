@@ -24,6 +24,16 @@ This first version is intentionally simple. It is primarily:
 - a structured reflection schema
 - a few realistic examples
 
+## Recommended Prompt Files
+
+If you want to use this with Claude or ChatGPT directly, start with:
+
+- [Good Parent Prompt universal.txt](./Good%20Parent%20Prompt%20universal.txt) for plain copy-paste use across tools
+- [Good Parent Prompt mobile.md](./Good%20Parent%20Prompt%20mobile.md) for a mobile-friendly version with QR access
+- [PROMPT.md](./PROMPT.md) for the fuller repository version
+
+Important: for Claude and ChatGPT, it usually works better to copy and paste the prompt text itself than to paste a raw GitHub URL. If you only give the model a URL, it may summarize the page instead of following the prompt as instructions.
+
 ## What It Is Not
 
 Good Parent Reflection is not:
@@ -65,13 +75,15 @@ The goal is not forced positivity. A grain of good should be behaviorally meanin
 
 ## How To Use
 
-1. Open [PROMPT.md](./PROMPT.md).
+1. Open [Good Parent Prompt universal.txt](./Good%20Parent%20Prompt%20universal.txt) for the simplest Claude/ChatGPT workflow.
 2. Copy the prompt into your AI tool of choice.
 3. Talk or type naturally about a specific episode with your child.
 4. Let the AI reflect the episode back to you.
 5. Save only the compact structured reflection if it feels useful to keep.
 
 The interaction works best when the parent describes one concrete episode at a time.
+
+If you want a short record for an analyst, the current prompts are set up to prefer a human-readable `Context / A / B / C / Hypothesis / What to try next` note rather than raw JSON, unless JSON is explicitly requested.
 
 ## How The Reflection Works
 
@@ -134,9 +146,13 @@ If a situation involves serious self-injury, aggression, elopement, choking, dan
 
 ```text
 good-parent-reflection/
+├── Good Parent Prompt universal.txt
+├── Good Parent Prompt mobile.md
 ├── README.md
 ├── PROMPT.md
 ├── LICENSE
+├── assets/
+│   └── good-parent-prompt-mobile-qr.png
 ├── schema/
 │   └── reflection.schema.json
 └── examples/
