@@ -1,0 +1,4 @@
+interface:
+  display_name: "Good Parent Reflection"
+  short_description: "ABC parent reflection and diary"
+  default_prompt: "Use $good-parent-reflection to help me record a parenting incident in ABC format and keep a therapist-ready ABC diary entry."

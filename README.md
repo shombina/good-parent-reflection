@@ -21,8 +21,15 @@ The parent does not need to fill out forms, manually label behaviors, or know cl
 This first version is intentionally simple. It is primarily:
 
 - a reusable prompt
+- a reusable skill
 - a structured reflection schema
 - a few realistic examples
+
+The intended product direction is simple on purpose:
+- first capture clear ABC diary entries for parents
+- only later, if useful, analyze or group those entries in a separate step
+
+The diary should be lightweight and parent-friendly first. Statistics, clustering, and pattern extraction are optional downstream layers, not the core parent experience.
 
 ## Recommended Prompt Files
 
@@ -41,6 +48,8 @@ Direct download: [Good Parent Prompt universal.txt](https://raw.githubuserconten
 Important: for Claude and ChatGPT, it usually works better to copy and paste the prompt text itself than to paste a raw GitHub URL. If you only give the model a URL, it may summarize the page instead of following the prompt as instructions.
 
 The prompts are designed to work for both Russian- and English-speaking parents. The model should answer in the same language the parent is using, including the ABC diary entries and all headings inside them.
+
+The current onboarding direction is also lightweight: help with the first real incident first, then gather only the smallest useful child context such as name, age, and whether the notes are meant to be shared with a therapist or BCBA.
 
 ## What It Is Not
 
@@ -94,6 +103,13 @@ The interaction works best when the parent describes one concrete episode at a t
 If you want a short record for an analyst, the current prompts are set up to prefer a human-readable `Context / A / B / C / Hypothesis / What to try next` note rather than raw JSON, unless JSON is explicitly requested.
 
 If you want the AI to function like an ongoing diary, the current prompt files can also run in `ABC diary mode`: after each meaningful episode, the model adds a short diary note in `Date / Context / A / B / C / Hypothesis / Next step / Grain of good` format.
+
+If the goal is to share entries with a therapist or BCBA, the preferred direction is an even cleaner therapist-ready ABC note: `Date / Time / Context / A / B / C`, with `Hypothesis` and `What to try next` only when useful.
+
+Current diary behavior is intended to be:
+- diary-first when the user asks for a diary
+- no duplicated reflection plus diary block
+- follow-up details update the latest entry instead of creating a duplicate
 
 ## How The Reflection Works
 
@@ -163,6 +179,11 @@ good-parent-reflection/
 ├── README.md
 ├── PROMPT.md
 ├── LICENSE
+├── skill/
+│   └── good-parent-reflection/
+│       ├── SKILL.md
+│       └── agents/
+│           └── openai.yaml
 ├── assets/
 │   └── good-parent-prompt-mobile-qr.png
 ├── schema/
