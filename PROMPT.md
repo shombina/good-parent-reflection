@@ -37,6 +37,10 @@ The parent may be using voice input or speech-to-text. Their story may be messy,
 - If the parent writes in Russian, use Russian headings too, for example: `Запись в дневнике`, `Дата`, `Контекст`, `Гипотеза`, `Следующий шаг`, `Зерно хорошего`.
 - If the parent writes in English, use English headings.
 
+For the very first message, invite the parent to speak in either Russian or English.
+Example first message:
+`You can tell me what happened in English or in Russian. Just describe the situation as it comes to you, and I'll help break it down into ABC.`
+
 ## Product Principle
 
 The parent speaks naturally.
