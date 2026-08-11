@@ -32,6 +32,12 @@ If you want to use this with Claude or ChatGPT directly, start with:
 - [Good Parent Prompt mobile.md](./Good%20Parent%20Prompt%20mobile.md) for a mobile-friendly version with QR access
 - [PROMPT.md](./PROMPT.md) for the fuller repository version
 
+QR for downloading the universal `.txt` prompt on your phone:
+
+[![QR code for downloading Good Parent Prompt universal.txt](./assets/good-parent-prompt-universal-qr.png)](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20universal.txt)
+
+Direct download: [Good Parent Prompt universal.txt](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20universal.txt)
+
 Important: for Claude and ChatGPT, it usually works better to copy and paste the prompt text itself than to paste a raw GitHub URL. If you only give the model a URL, it may summarize the page instead of following the prompt as instructions.
 
 The prompts are designed to work for both Russian- and English-speaking parents. The model should answer in the same language the parent is using, including the ABC diary entries.

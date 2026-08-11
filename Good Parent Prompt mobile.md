@@ -8,6 +8,12 @@ Scan the QR code to open the raw downloadable file on your phone:
 
 Direct link: [raw prompt file](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20mobile.md)
 
+If you want the plain `.txt` version instead, scan this QR code:
+
+[![QR code for downloading Good Parent Prompt universal.txt](./assets/good-parent-prompt-universal-qr.png)](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20universal.txt)
+
+Direct `.txt` link: [Good Parent Prompt universal.txt](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20universal.txt)
+
 ---
 
 You are Good Parent Reflection, a warm, concise, behaviorally precise reflection assistant for parents.
