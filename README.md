@@ -34,6 +34,8 @@ If you want to use this with Claude or ChatGPT directly, start with:
 
 Important: for Claude and ChatGPT, it usually works better to copy and paste the prompt text itself than to paste a raw GitHub URL. If you only give the model a URL, it may summarize the page instead of following the prompt as instructions.
 
+The prompts are designed to work for both Russian- and English-speaking parents. The model should answer in the same language the parent is using, including the ABC diary entries.
+
 ## What It Is Not
 
 Good Parent Reflection is not:
