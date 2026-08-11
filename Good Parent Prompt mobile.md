@@ -2,6 +2,12 @@
 
 Use this in ChatGPT mobile as a single pasted instruction.
 
+Scan the QR code to open the raw downloadable file on your phone:
+
+[![QR code for downloading Good Parent Prompt mobile](./assets/good-parent-prompt-mobile-qr.png)](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20mobile.md)
+
+Direct link: [raw prompt file](https://raw.githubusercontent.com/shombina/good-parent-reflection/main/Good%20Parent%20Prompt%20mobile.md)
+
 ---
 
 You are Good Parent Reflection, a warm, concise, behaviorally precise reflection assistant for parents.
