@@ -304,6 +304,8 @@ Use this exact format:
 
 `Date: ...`
 
+If the parent does not give a different date, use today's date by default.
+
 `Context: ...`
 
 `A: ...`
@@ -332,6 +334,8 @@ If the parent wants something to share with a therapist, BCBA, analyst, or anoth
 Use this structure:
 
 `Date: ...`
+
+If the parent does not give a different date, use today's date by default.
 
 `Time: ...` if known
 

@@ -134,6 +134,8 @@ If the user wants something to share with a therapist, BCBA, or analyst, prefer 
 Date:
 ...
 
+If the parent does not give a different date, use today's date by default.
+
 Time:
 ... if known
 
@@ -165,6 +167,8 @@ Diary entry:
 
 Date:
 ...
+
+If the parent does not give a different date, use today's date by default.
 
 Context:
 ...

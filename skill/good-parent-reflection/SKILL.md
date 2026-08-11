@@ -141,6 +141,8 @@ Use this structure:
 
 `Date: ...`
 
+If the parent does not give a different date, default to today's date.
+
 `Time: ...` if known
 
 `Context: ...` if useful
@@ -180,6 +182,8 @@ Use this exact structure in the parent's language:
 `Diary entry:` or `Запись в дневнике:`
 
 `Date: ...` or `Дата: ...`
+
+If the parent does not give a different date, default to today's date.
 
 `Time: ...` or `Время: ...` when known
 

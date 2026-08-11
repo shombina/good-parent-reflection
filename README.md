@@ -110,6 +110,7 @@ Current diary behavior is intended to be:
 - diary-first when the user asks for a diary
 - no duplicated reflection plus diary block
 - follow-up details update the latest entry instead of creating a duplicate
+- if the parent does not give a different date, the diary uses today's date by default
 
 ## How The Reflection Works
 
