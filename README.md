@@ -65,7 +65,7 @@ The goal is not forced positivity. A grain of good should be behaviorally meanin
 
 ## How To Use
 
-1. Open [PROMPT.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/PROMPT.md).
+1. Open [PROMPT.md](./PROMPT.md).
 2. Copy the prompt into your AI tool of choice.
 3. Talk or type naturally about a specific episode with your child.
 4. Let the AI reflect the episode back to you.
@@ -155,9 +155,9 @@ The examples show the intended flow:
 
 See:
 
-- [examples/transition.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/examples/transition.md)
-- [examples/bedtime.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/examples/bedtime.md)
-- [examples/denied-access.md](/Users/lempi/code/grains%20of%20good/good-parent-reflection/examples/denied-access.md)
+- [examples/transition.md](./examples/transition.md)
+- [examples/bedtime.md](./examples/bedtime.md)
+- [examples/denied-access.md](./examples/denied-access.md)
 
 ## License
 
