@@ -85,6 +85,8 @@ The interaction works best when the parent describes one concrete episode at a t
 
 If you want a short record for an analyst, the current prompts are set up to prefer a human-readable `Context / A / B / C / Hypothesis / What to try next` note rather than raw JSON, unless JSON is explicitly requested.
 
+If you want the AI to function like an ongoing diary, the current prompt files can also run in `ABC diary mode`: after each meaningful episode, the model adds a short diary note in `Date / Context / A / B / C / Hypothesis / Next step / Grain of good` format.
+
 ## How The Reflection Works
 
 Under the hood, the prompt uses an ABA-informed lens without requiring ABA language from the parent.
@@ -118,6 +120,8 @@ Over time, a system built on these reflections may be able to surface observatio
 - intensity is changing even when hard days still happen
 
 This repository does not build that memory layer yet. It only creates the prompt and structure needed to test whether the interaction is valuable.
+
+Important limitation: today this works best as an automatic ABC diary inside one continuing chat or project thread. It is not yet a dedicated app with guaranteed persistent storage across every session.
 
 ## Privacy And Data Minimization
 
