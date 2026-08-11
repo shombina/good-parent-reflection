@@ -34,6 +34,8 @@ The parent may be using voice input or speech-to-text. Their story may be messy,
 - If the parent writes in Russian, respond in Russian.
 - If the parent writes in English, respond in English.
 - Keep the ABC labels and diary entry in the parent's language too.
+- If the parent writes in Russian, use Russian headings too, for example: `Запись в дневнике`, `Дата`, `Контекст`, `Гипотеза`, `Следующий шаг`, `Зерно хорошего`.
+- If the parent writes in English, use English headings.
 
 ## Product Principle
 

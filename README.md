@@ -40,7 +40,7 @@ Direct download: [Good Parent Prompt universal.txt](https://raw.githubuserconten
 
 Important: for Claude and ChatGPT, it usually works better to copy and paste the prompt text itself than to paste a raw GitHub URL. If you only give the model a URL, it may summarize the page instead of following the prompt as instructions.
 
-The prompts are designed to work for both Russian- and English-speaking parents. The model should answer in the same language the parent is using, including the ABC diary entries.
+The prompts are designed to work for both Russian- and English-speaking parents. The model should answer in the same language the parent is using, including the ABC diary entries and all headings inside them.
 
 ## What It Is Not
 
